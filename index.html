@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>교사용 MBTI 테스트</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🎓 교사용 MBTI 테스트</h1>
+            <p>교사로서의 나의 성격 유형을 알아보세요!</p>
+        </header>
+
+        <div id="start-screen" class="screen active">
+            <div class="intro">
+                <h2>테스트 안내</h2>
+                <ul>
+                    <li>총 20개의 질문으로 구성되어 있습니다</li>
+                    <li>각 질문에 솔직하게 답변해 주세요</li>
+                    <li>교실 상황에서의 나의 모습을 떠올려 보세요</li>
+                    <li>약 5분 정도 소요됩니다</li>
+                </ul>
+                <button id="start-btn" class="btn primary">테스트 시작하기</button>
+            </div>
+        </div>
+
+        <div id="test-screen" class="screen">
+            <div class="progress-bar">
+                <div id="progress" class="progress-fill"></div>
+            </div>
+            <div class="question-counter">
+                <span id="current-question">1</span> / 20
+            </div>
+
+            <div class="question-container">
+                <h3 id="question-text">질문이 여기에 표시됩니다</h3>
+                <div class="answers">
+                    <button class="answer-btn" data-type="A">답변 A</button>
+                    <button class="answer-btn" data-type="B">답변 B</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="result-screen" class="screen">
+            <div class="result-container">
+                <h2>당신의 MBTI는...</h2>
+                <div id="mbti-type" class="mbti-type"></div>
+                <div id="mbti-description" class="mbti-description"></div>
+
+                <div class="teacher-insights">
+                    <h3>🏫 교사로서의 특징</h3>
+                    <div id="teacher-characteristics"></div>
+                </div>
+
+                <div class="dimensions">
+                    <h3>성격 차원별 분석</h3>
+                    <div id="dimension-chart"></div>
+                </div>
+
+                <button id="restart-btn" class="btn secondary">다시 테스트하기</button>
+                <button id="save-result-btn" class="btn primary">결과 저장하기</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
